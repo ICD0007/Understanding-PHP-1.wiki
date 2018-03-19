@@ -16,9 +16,22 @@ whenever a user asks to view a **web page** in their browser:
 * The releases have continued. The current version in PHP7
 * can be embedded into HTML
 
+## PHP variable
+* A variable is a container that stores values, values can be of any PHP supported data types
+
+![Variable](http://i68.tinypic.com/63uhvr.jpg)
+
+See more in Clever Techie File
+
+
+
+
 ## Embedding PHP Script
-<!DOCTYPE html>
-<html lang="en">
+
+Launch a plain text editor and create a valid barebones HTML5 document with an empty body section, as below:
+
+`<!DOCTYPE html>`
+`<html lang="en">`
 <head><meta charset="UTF-8">
 	<title>Web Tech Understanding PHP 1</title>
 </head>
@@ -26,3 +39,8 @@ whenever a user asks to view a **web page** in their browser:
 
 </body>
 </html>
+
+Now, insert tags into the body section to contain PHP code 
+`<?php`
+
+`?>`
