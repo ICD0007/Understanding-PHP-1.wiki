@@ -1,9 +1,11 @@
 # Understanding-PHP-1!
 ## Lets first try to understand some basics
 ### First about How HTML, PHP & MYSQL Work
+
 ![pic1](http://i65.tinypic.com/302uwxw.png)
 
-whenever a user asks to view a **web page** in their browser: 
+
+Whenever a user asks to view a **web page** in their browser: 
 * it requests the page from a web server, and receives the page in response, via the HTTP protocol. 
 * Where a page contains PHP script, the **web server** may first call upon the **PHP engine** to process the code and, if required, request data from a **MySQL database** before sending the response to the browser.
 
