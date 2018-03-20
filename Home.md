@@ -7,6 +7,13 @@ whenever a user asks to view a **web page** in their browser:
 ![cloud-1](http://i67.tinypic.com/23v0qw4.png)
  
 ## What is PHP?
+* PHP is a programming language. 
+* PHP stands for PHP: Hypertext Preprocessor. 
+* It is a recursive acronym because it references itself.
+* Its like JavaScript in the sense that you spend most of your time dealing with values and making decisions about which path through your code should be followed at any given time.
+* Its also like HTML in that, you habe to deal with output (tags that your users view through the lens of their web browsers)
+
+## A Bit of History
 * PHP is a widely-used general purpose scripting language that is especially suited for web development
 * Created by programmer, Rasmus Ledorf ( as a set of scripts to maintain his website that he released as "Personal Home 
  Page Tools (PHP Tools) version 1.0" on June 8, 1995.
@@ -14,33 +21,11 @@ whenever a user asks to view a **web page** in their browser:
 * The name was changed to "PHP:Hypertext Preprocessor" in Version 3 in 1998
 * By 2000, PHP4 was release, powered by the new Zend engine, a virtual machine
 * The releases have continued. The current version in PHP7
+ 
+
+## What PHP and MySQL can Do
+* PHP can handle **payment processing** on its own and it can **connect with services** like _PayPal_ and _Google Chechout_.
+* PHP can **store**  and **load images** from a database or a file system and give you the ability to **log users in** and **out** as well as **control what they see throughout your application**.
+* PHP can do everything from **grabbing a username** based on a user ID to **storing the details** about financial transactions to actually **creating tables** and **updating their structures** 
 * can be embedded into HTML
-
-## PHP variable
-* A variable is a container that stores values, values can be of any PHP supported data types
-
-![Variable](http://i68.tinypic.com/63uhvr.jpg)
-
-See more in Clever Techie File
-
-
-
-
-## Embedding PHP Script
-
-Launch a plain text editor and create a valid barebones HTML5 document with an empty body section, as below:
-
-`<!DOCTYPE html>`
-`<html lang="en">`
-<head><meta charset="UTF-8">
-	<title>Web Tech Understanding PHP 1</title>
-</head>
-<body>
-
-</body>
-</html>
-
-Now, insert tags into the body section to contain PHP code 
-`<?php`
-
-`?>`
+* PHP can easily connect to MySQL.
